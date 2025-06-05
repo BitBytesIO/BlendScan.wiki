@@ -1,5 +1,4 @@
-Welcome to the BlendScan wiki!
-# BlendScan Wiki - Comprehensive Documentation
+# Welcome to the BlendScan wiki!
 
 ## Table of Contents
 
