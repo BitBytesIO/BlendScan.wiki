@@ -1,5 +1,3 @@
-# Welcome to the BlendScan wiki!
-
 ## Table of Contents
 
 - [Overview](#overview)
